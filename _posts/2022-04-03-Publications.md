@@ -5,6 +5,11 @@ classes: wide
 Here is a list of my scientific publications.
 
 **2026**
+- *<ins>Healthcare-seeking behavior and hidden influenza-like-illness across the COVID-19 pandemic: A multi-country participatory surveillance study</ins>*\
+[PLOS Digital Health](https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001893)
+
+- *<ins>Infant respiratory syncytial virus immunisation strategies and projected hospitalisations across 28 EU/EEA countries: a modelling study</ins>*\
+[Lancet Regional Health](https://www.thelancet.com/journals/lanepe/article/PIIS2666-7762(26)00393-5/fulltext)
 
 - *<ins>Assessing dengue knowledge, attitudes and preventive practices in France and Italy: A cross-sectional study using participatory surveillance cohorts</ins>*\
 [PLOS Global Public Health](https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007162)
